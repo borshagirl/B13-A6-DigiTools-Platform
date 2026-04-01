@@ -1,0 +1,113 @@
+
+[
+  {
+    "id": 1,
+    "name": "AI Resume Builder",
+    "description": "Create professional resumes with AI assistance.",
+    "price": 9.99,
+    "period": "monthly",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": ["100+ templates", "ATS optimization", "Export to PDF"],
+    "icon": "FaFileAlt"
+  },
+  {
+    "id": 2,
+    "name": "Design Kit Pro",
+    "description": "Access premium UI/UX design assets and templates.",
+    "price": 29.99,
+    "period": "one-time",
+    "tag": "best seller",
+    "tagType": "best",
+    "features": ["500+ UI kits", "Figma files", "Free updates"],
+    "icon": "FaPaintBrush"
+  },
+  {
+    "id": 3,
+    "name": "AI Content Writer",
+    "description": "Generate blogs, ads, and social media content instantly.",
+    "price": 14.99,
+    "period": "monthly",
+    "tag": "new",
+    "tagType": "new",
+    "features": ["Unlimited words", "SEO optimization", "Multi-language"],
+    "icon": "FaPenNib"
+  },
+  {
+    "id": 4,
+    "name": "Productivity Planner",
+    "description": "Organize tasks and boost productivity with smart tools.",
+    "price": 5.99,
+    "period": "monthly",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": ["Task tracking", "Reminders", "Analytics dashboard"],
+    "icon": "FaTasks"
+  },
+  {
+    "id": 5,
+    "name": "Social Media Scheduler",
+    "description": "Schedule and manage posts across all platforms.",
+    "price": 19.99,
+    "period": "monthly",
+    "tag": "best seller",
+    "tagType": "best",
+    "features": ["Auto posting", "Analytics", "Multi-platform support"],
+    "icon": "FaShareAlt"
+  },
+  {
+    "id": 6,
+    "name": "Logo Maker AI",
+    "description": "Design stunning logos using AI-powered tools.",
+    "price": 12.99,
+    "period": "one-time",
+    "tag": "new",
+    "tagType": "new",
+    "features": ["Instant logo generation", "Custom colors", "High-res download"],
+    "icon": "FaMagic"
+  },
+  {
+    "id": 7,
+    "name": "Website Builder",
+    "description": "Build responsive websites without coding.",
+    "price": 49.99,
+    "period": "yearly",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": ["Drag & drop", "SEO tools", "Hosting included"],
+    "icon": "FaGlobe"
+  },
+  {
+    "id": 8,
+    "name": "Stock Image Library",
+    "description": "Get access to millions of high-quality images.",
+    "price": 24.99,
+    "period": "monthly",
+    "tag": "best seller",
+    "tagType": "best",
+    "features": ["HD images", "Commercial license", "Unlimited downloads"],
+    "icon": "FaImage"
+  },
+  {
+    "id": 9,
+    "name": "Video Editor Pro",
+    "description": "Edit videos easily with advanced features.",
+    "price": 39.99,
+    "period": "one-time",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": ["4K export", "Effects library", "Audio tools"],
+    "icon": "FaVideo"
+  },
+  {
+    "id": 10,
+    "name": "AI Chatbot Builder",
+    "description": "Create smart chatbots for websites and apps.",
+    "price": 19.99,
+    "period": "monthly",
+    "tag": "new",
+    "tagType": "new",
+    "features": ["No-code setup", "Custom responses", "API integration"],
+    "icon": "FaRobot"
+  }
+]
